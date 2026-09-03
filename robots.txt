@@ -12,4 +12,4 @@ Disallow: /
 User-agent: DotBot
 Disallow: /
 
-Sitemap: https://western-sydney-kitchen-renovation-w-150.ondigitalocean.app/sitemap.xml
+Sitemap: http://western-sydney-kitchen-renovation-w-150.s3-website-ap-southeast-2.amazonaws.com/sitemap.xml

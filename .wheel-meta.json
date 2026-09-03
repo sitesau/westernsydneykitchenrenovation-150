@@ -6,12 +6,13 @@
   "node_role": "buffer",
   "money_target": "westernsydneykitchenrenovation.com.au",
   "primary_kw": "western sydney kitchen renovation",
-  "intended_url": "https://western-sydney-kitchen-renovation-w-150.ondigitalocean.app/",
+  "intended_url": "http://western-sydney-kitchen-renovation-w-150.s3-website-ap-southeast-2.amazonaws.com/index.html",
   "links": [
     {
       "target_url": "https://western-sydney-kitchen-renovation-guide.vercel.app/",
       "anchor": "western sydney kitchen renovation",
       "rel": "follow"
     }
-  ]
+  ],
+  "structure": "wheel"
 }
